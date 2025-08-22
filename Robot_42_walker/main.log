@@ -1,0 +1,17 @@
+nohup: ignoring input
+INFO:     Started server process [3201062]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8089 (Press CTRL+C to quit)
+INFO:     220.181.3.177:56614 - "GET /api/hospitalregistration/list HTTP/1.1" 200 OK
+INFO:     220.181.3.177:56797 - "GET /api/hospitalregistration/list?ps=5&pn=1 HTTP/1.1" 200 OK
+INFO:     220.181.3.177:56886 - "GET /api/hospitalregistration/list?ps=5&pn=2 HTTP/1.1" 200 OK
+INFO:     220.181.3.177:57144 - "GET /api/hospitalregistration/flow/hospitalregistration?id=10 HTTP/1.1" 404 Not Found
+INFO:     220.181.3.177:57370 - "GET /api/hospitalregistration/flow/hospitalregistrationinfo?id=10 HTTP/1.1" 200 OK
+INFO:     220.181.3.177:57609 - "GET /api/hospitalregistration/flow/hospitalregistrationinfo HTTP/1.1" 422 Unprocessable Entity
+INFO:     54.86.50.139:51453 - "POST /api/hospitalregistration/result/update HTTP/1.1" 200 OK
+INFO:     220.181.3.177:63120 - "GET /api/hospitalregistration/flow/hospitalregistrationinfo?id=10 HTTP/1.1" 200 OK
+INFO:     220.181.3.177:63305 - "GET /api/hospitalregistration/list HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.70:56379 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.40:44525 - "GET /favicon.ico HTTP/1.1" 404 Not Found

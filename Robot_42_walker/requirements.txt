@@ -1,0 +1,10 @@
+# Python 3.10
+# 生产依赖（精简版）
+fastapi==0.104.0
+uvicorn==0.24.0
+gunicorn==21.2.0           # 多进程管理[3,8](@ref)
+pydantic-settings==2.1.0   # 配置管理[6](@ref)
+
+# 异步数据库驱动（按需添加）
+#asyncpg                    # PostgreSQL
+#aiomysql                   # MySQL
